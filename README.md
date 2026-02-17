@@ -41,6 +41,7 @@ Lien en ligne → (mets ici ton lien GitHub Pages ou hébergement quand c’est 
 ## Contact
 
 - Email : m.ahaytar1457@uca.ac.ma
+- Personal Email: simo.ahitar@gmail.com
 - Ville : Marrakech, Maroc
 - Téléphone : +212 6 66 66 66 66
 
